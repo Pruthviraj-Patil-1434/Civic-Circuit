@@ -7,5 +7,6 @@ import com.spring.civic.model.Article;
 
 @Repository
 public interface ArticelRepo extends JpaRepository<Article, Integer> {
-
+	
+	Article findByLexiconId(int lexiconId);
 }
